@@ -56,7 +56,7 @@ function SolutionsPage() {
             </div>
             <div className="grid gap-3 sm:grid-cols-3">
               {s.services.map((slug) => {
-                const svc = serviceMap[slug];
+                const svc = serviceMap[slug]!;
                 return (
                   <Link
                     key={slug}
