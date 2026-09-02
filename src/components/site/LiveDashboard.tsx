@@ -147,7 +147,7 @@ export function LiveDashboard() {
                 <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-surface-2">
                   <div
                     className="h-full rounded-full bg-[image:var(--gradient-accent)] transition-[width] duration-700"
-                    style={{ width: `${(f.value / funnel[0].value) * 100}%` }}
+                    style={{ width: `${(f.value / funnel[0]!.value) * 100}%` }}
                   />
                 </div>
               </div>

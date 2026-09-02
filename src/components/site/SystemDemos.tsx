@@ -354,7 +354,7 @@ function VoiceDemo() {
                     setLines((l) => [
                       ...l,
                       { from: "user", text: o },
-                      ...voiceOptions[o].map((t) => ({ from: "ai" as const, text: t })),
+                      ...voiceOptions[o]!.map((t) => ({ from: "ai" as const, text: t })),
                     ])
                   }
                   className="rounded-full border border-border px-2.5 py-1 text-[12px] transition-colors hover:border-accent/40 hover:bg-accent/6 hover:text-accent"
@@ -469,7 +469,7 @@ function MarketingDemo() {
           <div className="mt-2 h-1 overflow-hidden rounded-full bg-surface-2">
             <div
               className="h-full rounded-full bg-accent"
-              style={{ width: `${(s.value / steps[0].value) * 100}%` }}
+              style={{ width: `${(s.value / steps[0]!.value) * 100}%` }}
             />
           </div>
         </div>
@@ -510,7 +510,7 @@ export function SystemDemos({ initial }: { initial?: string }) {
           </button>
         ))}
       </div>
-      <div className="pt-8">{tabs[active].node}</div>
+      <div className="pt-8">{tabs[active]!.node}</div>
     </div>
   );
 }

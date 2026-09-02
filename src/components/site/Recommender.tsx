@@ -102,11 +102,11 @@ export function Recommender() {
     const ranked = (Object.entries(scores) as [ServiceSlug, number][])
       .sort((a, b) => b[1] - a[1])
       .slice(0, 3)
-      .map(([slug]) => serviceMap[slug]);
+      .map(([slug]) => serviceMap[slug]!);
     return ranked;
   }, [answers, done]);
 
-  const q = questions[Math.min(step, questions.length - 1)];
+  const q = questions[Math.min(step, questions.length - 1)]!;
 
   return (
     <div className="overflow-hidden rounded-xl border border-border bg-card shadow-[var(--shadow-card)]">
@@ -166,7 +166,7 @@ export function Recommender() {
           <p className="eyebrow">Recommended solution</p>
           <h3 className="mt-2 text-xl font-semibold sm:text-2xl">
             {result && result.length
-              ? `${result[0].name}${result[1] ? ` + ${result[1].name}` : ""}`
+              ? `${result[0]!.name}${result[1] ? ` + ${result[1]!.name}` : ""}`
               : "Custom AI Systems"}
           </h3>
           <p className="mt-3 max-w-2xl text-[14px] leading-relaxed text-muted-foreground">
