@@ -102,7 +102,7 @@ export function Recommender() {
     const ranked = (Object.entries(scores) as [ServiceSlug, number][])
       .sort((a, b) => b[1] - a[1])
       .slice(0, 3)
-      .map(([slug]) => serviceMap[slug]);
+      .map(([slug]) => serviceMap[slug]!);
     return ranked;
   }, [answers, done]);
 
