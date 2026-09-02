@@ -252,7 +252,7 @@ export function LeadPipeline() {
     setPlaying(true);
   }, []);
 
-  const Body = stageBodies[active];
+  const Body = stageBodies[active]!;
 
   return (
     <div className="overflow-hidden rounded-xl border border-border bg-card shadow-[var(--shadow-raised)]">
