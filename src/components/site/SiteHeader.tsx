@@ -3,36 +3,16 @@ import { useEffect, useState } from "react";
 import { ArrowRight, ArrowUpRight, Menu, X, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { services, solutions } from "@/data/services";
-
-function LogoMark() {
-  return (
-    <svg viewBox="0 0 120 64" className="h-9 w-auto" aria-hidden="true">
-      <defs>
-        <linearGradient id="ab7grad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="oklch(0.55 0.24 264)" />
-          <stop offset="100%" stopColor="oklch(0.62 0.19 245)" />
-        </linearGradient>
-      </defs>
-      <g fill="none" stroke="url(#ab7grad)" strokeWidth="5" strokeLinejoin="round" strokeLinecap="round">
-        <path d="M4 58 L28 6 L46 44" />
-        <path d="M18 40 L38 40" />
-        <path d="M52 8 H80 a13 13 0 0 1 0 26 H56 M56 34 H80 a13 13 0 0 1 0 26 H52" />
-        <path d="M92 8 H116 L98 58" />
-      </g>
-    </svg>
-  );
-}
+import ab7Logo from "@/assets/ab7-logo.png.asset.json";
 
 function Wordmark() {
   return (
-    <Link to="/" className="group flex items-center gap-3">
-      <LogoMark />
-      <span className="text-[19px] leading-none font-extrabold tracking-tight">
-        <span className="text-accent">AB7</span>
-        <span className="text-foreground">TECHDEVS</span>{" "}
-        <span className="text-accent">AI</span>{" "}
-        <span className="font-medium text-foreground/80">Systems</span>
-      </span>
+    <Link to="/" aria-label="AB7TECHDEVS AI Systems — home" className="group flex items-center">
+      <img
+        src={ab7Logo.url}
+        alt="AB7TECHDEVS AI Systems"
+        className="h-11 w-auto transition-transform duration-300 group-hover:scale-[1.02]"
+      />
     </Link>
   );
 }
