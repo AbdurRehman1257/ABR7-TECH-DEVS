@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { solutions } from "@/data/services";
+import logoAsset from "@/assets/ab7-logo.jpg.asset.json";
 
 const footerServices = [
   { slug: "ai-voice-agents", name: "AI Voice Agents" },
@@ -16,9 +17,11 @@ export function SiteFooter() {
       <div className="container-x grid gap-10 py-16 md:grid-cols-4">
         <div className="md:pr-8">
           <div className="flex items-center gap-2.5">
-            <span className="flex h-7 w-7 items-center justify-center rounded-[7px] bg-navy font-mono text-[11px] font-semibold text-navy-foreground">
-              AB
-            </span>
+            <img
+              src={logoAsset.url}
+              alt="AB7TECHDEVS logo"
+              className="h-8 w-8 rounded-[7px] object-cover"
+            />
             <span className="text-[13px] font-semibold">AB7TECHDEVS AI Systems</span>
           </div>
           <p className="mt-4 max-w-xs text-[13px] leading-relaxed text-muted-foreground">
