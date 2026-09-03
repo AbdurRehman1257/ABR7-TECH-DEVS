@@ -7,7 +7,11 @@ import ab7Logo from "@/assets/ab7-logo.png.asset.json";
 
 function Wordmark() {
   return (
-    <Link to="/" aria-label="AB7TECHDEVS AI Systems — home" className="group flex items-center">
+    <Link
+      to="/"
+      aria-label="AB7TECHDEVS AI Systems — home"
+      className="group flex h-full items-center border-r border-border pr-5"
+    >
       <img
         src={ab7Logo.url}
         alt="AB7TECHDEVS AI Systems"
@@ -112,7 +116,7 @@ export function SiteHeader() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur-md">
+    <header className="sticky top-0 z-50 bg-background/85 backdrop-blur-md">
       <div
         className={cn(
           "container-x flex items-center justify-between transition-[height] duration-300",
