@@ -4,17 +4,34 @@ import { ArrowRight, Menu, X, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { services, solutions } from "@/data/services";
 
+function LogoMark() {
+  return (
+    <svg viewBox="0 0 120 64" className="h-9 w-auto" aria-hidden="true">
+      <defs>
+        <linearGradient id="ab7grad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="oklch(0.55 0.24 264)" />
+          <stop offset="100%" stopColor="oklch(0.62 0.19 245)" />
+        </linearGradient>
+      </defs>
+      <g fill="none" stroke="url(#ab7grad)" strokeWidth="5" strokeLinejoin="round" strokeLinecap="round">
+        <path d="M4 58 L28 6 L46 44" />
+        <path d="M18 40 L38 40" />
+        <path d="M52 8 H80 a13 13 0 0 1 0 26 H56 M56 34 H80 a13 13 0 0 1 0 26 H52" />
+        <path d="M92 8 H116 L98 58" />
+      </g>
+    </svg>
+  );
+}
+
 function Wordmark() {
   return (
-    <Link to="/" className="group flex items-center gap-2.5">
-      <span className="flex h-7 w-7 items-center justify-center rounded-[7px] bg-navy font-mono text-[11px] font-semibold tracking-tight text-navy-foreground">
-        AB
-      </span>
-      <span className="flex flex-col leading-none">
-        <span className="text-[13px] font-semibold tracking-tight">AB7TECHDEVS</span>
-        <span className="mt-0.5 font-mono text-[9px] tracking-[0.18em] text-muted-foreground uppercase">
-          AI Systems
-        </span>
+    <Link to="/" className="group flex items-center gap-3">
+      <LogoMark />
+      <span className="text-[19px] leading-none font-extrabold tracking-tight">
+        <span className="text-accent">AB7</span>
+        <span className="text-foreground">TECHDEVS</span>{" "}
+        <span className="text-accent">AI</span>{" "}
+        <span className="font-medium text-foreground/80">Systems</span>
       </span>
     </Link>
   );
@@ -28,23 +45,24 @@ const navLinks = [
 
 export function AnnouncementBar() {
   return (
-    <div className="border-b border-border bg-navy">
-      <div className="container-x flex items-center justify-center gap-2 py-2 text-center">
-        <span className="hidden font-mono text-[10px] tracking-[0.16em] text-navy-foreground/50 uppercase sm:inline">
-          AB7TECHDEVS AI Systems
+    <div className="border-b border-border bg-surface">
+      <div className="container-x flex items-center justify-between gap-4 py-2.5">
+        <span className="inline-flex items-center gap-2.5 text-[13px] text-foreground/80">
+          <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+          Enterprise AI systems engineered for measurable growth.
         </span>
-        <span className="hidden h-3 w-px bg-navy-foreground/20 sm:inline" />
         <Link
           to="/solutions"
-          className="group inline-flex items-center gap-1.5 text-[12px] text-navy-foreground/85 transition-colors hover:text-navy-foreground"
+          className="group inline-flex items-center gap-1.5 text-[13px] font-semibold text-foreground"
         >
-          Building intelligent systems for the next generation of enterprise operations
-          <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
+          Explore systems
+          <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
         </Link>
       </div>
     </div>
   );
 }
+
 
 function MegaPanel({ kind, onNavigate }: { kind: "solutions" | "services"; onNavigate: () => void }) {
   if (kind === "solutions") {
