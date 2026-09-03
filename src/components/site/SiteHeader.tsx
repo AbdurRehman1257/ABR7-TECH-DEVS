@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { ArrowRight, Menu, X, ChevronDown } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Menu, X, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { services, solutions } from "@/data/services";
 
