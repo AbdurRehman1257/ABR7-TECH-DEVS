@@ -116,7 +116,7 @@ export function SiteHeader() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur-md lg:border-b-0">
+    <header className="sticky top-0 z-50 bg-background/85 backdrop-blur-md">
       <div
         className={cn(
           "container-x flex items-center justify-between transition-[height] duration-300",
