@@ -7,7 +7,11 @@ import ab7Logo from "@/assets/ab7-logo.png.asset.json";
 
 function Wordmark() {
   return (
-    <Link to="/" aria-label="AB7TECHDEVS AI Systems — home" className="group flex items-center">
+    <Link
+      to="/"
+      aria-label="AB7TECHDEVS AI Systems — home"
+      className="group flex h-full items-center border-r border-border pr-5"
+    >
       <img
         src={ab7Logo.url}
         alt="AB7TECHDEVS AI Systems"
