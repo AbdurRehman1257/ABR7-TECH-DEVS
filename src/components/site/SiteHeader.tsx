@@ -3,23 +3,15 @@ import { useEffect, useState } from "react";
 import { ArrowRight, ArrowUpRight, Menu, X, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { services, solutions } from "@/data/services";
+import logoAsset from "@/assets/ab7-logo.jpg.asset.json";
 
 function LogoMark() {
   return (
-    <svg viewBox="0 0 120 64" className="h-9 w-auto" aria-hidden="true">
-      <defs>
-        <linearGradient id="ab7grad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="oklch(0.55 0.24 264)" />
-          <stop offset="100%" stopColor="oklch(0.62 0.19 245)" />
-        </linearGradient>
-      </defs>
-      <g fill="none" stroke="url(#ab7grad)" strokeWidth="5" strokeLinejoin="round" strokeLinecap="round">
-        <path d="M4 58 L28 6 L46 44" />
-        <path d="M18 40 L38 40" />
-        <path d="M52 8 H80 a13 13 0 0 1 0 26 H56 M56 34 H80 a13 13 0 0 1 0 26 H52" />
-        <path d="M92 8 H116 L98 58" />
-      </g>
-    </svg>
+    <img
+      src={logoAsset.url}
+      alt="AB7TECHDEVS logo"
+      className="h-10 w-10 rounded-md object-cover"
+    />
   );
 }
 
