@@ -199,7 +199,7 @@ function WhatsAppDemo() {
 
   return (
     <ChatShell
-      title="ABsoftwaredevs AI Systems"
+      title="AB7TECHDEVS AI Systems"
       subtitle="AI Active · WhatsApp-style demo"
       icon={<MessageCircle className="h-4 w-4 text-background" />}
       accentClass="bg-success"
@@ -256,7 +256,7 @@ function InstagramDemo() {
 }
 
 const voiceScript = [
-  { from: "ai", text: "Hi, you've reached ABsoftwaredevs AI Systems. How can I help you today?" },
+  { from: "ai", text: "Hi, you've reached AB7TECHDEVS AI Systems. How can I help you today?" },
 ];
 
 const voiceOptions: Record<string, string[]> = {

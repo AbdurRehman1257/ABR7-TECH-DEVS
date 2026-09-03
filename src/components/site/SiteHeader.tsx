@@ -11,7 +11,7 @@ function Wordmark() {
         AB
       </span>
       <span className="flex flex-col leading-none">
-        <span className="text-[13px] font-semibold tracking-tight">ABsoftwaredevs</span>
+        <span className="text-[13px] font-semibold tracking-tight">AB7TECHDEVS</span>
         <span className="mt-0.5 font-mono text-[9px] tracking-[0.18em] text-muted-foreground uppercase">
           AI Systems
         </span>
@@ -31,7 +31,7 @@ export function AnnouncementBar() {
     <div className="border-b border-border bg-navy">
       <div className="container-x flex items-center justify-center gap-2 py-2 text-center">
         <span className="hidden font-mono text-[10px] tracking-[0.16em] text-navy-foreground/50 uppercase sm:inline">
-          ABsoftwaredevs AI Systems
+          AB7TECHDEVS AI Systems
         </span>
         <span className="hidden h-3 w-px bg-navy-foreground/20 sm:inline" />
         <Link

@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { Section, SectionHeading } from "@/components/site/primitives";
 import { FinalCta } from "@/components/site/FinalCta";
 
-const title = "Case Studies | ABsoftwaredevs AI Systems";
+const title = "Case Studies | AB7TECHDEVS AI Systems";
 const description =
   "How we document enterprise AI system engagements: problem, system built, implementation, and verified business impact — published only with client approval.";
 

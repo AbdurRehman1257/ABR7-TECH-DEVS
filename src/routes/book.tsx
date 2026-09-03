@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Section, SectionHeading } from "@/components/site/primitives";
 import { BookingWidget } from "@/components/site/BookingWidget";
 
-const title = "Book an Enterprise Strategy Call | ABsoftwaredevs AI Systems";
+const title = "Book an Enterprise Strategy Call | AB7TECHDEVS AI Systems";
 const description =
   "Book a 30-minute enterprise strategy call to scope an AI automation or custom software system around your existing business infrastructure.";
 

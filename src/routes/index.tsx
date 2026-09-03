@@ -9,9 +9,9 @@ import { FinalCta } from "@/components/site/FinalCta";
 import { Section, SectionHeading } from "@/components/site/primitives";
 import { services, solutions } from "@/data/services";
 
-const title = "ABsoftwaredevs AI Systems | Enterprise AI Automation & Software Systems";
+const title = "AB7TECHDEVS AI Systems | Enterprise AI Automation & Software Systems";
 const description =
-  "ABsoftwaredevs AI Systems builds enterprise AI automation, intelligent agents, custom software, and AI-powered business systems designed around real operational workflows.";
+  "AB7TECHDEVS AI Systems builds enterprise AI automation, intelligent agents, custom software, and AI-powered business systems designed around real operational workflows.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -63,7 +63,7 @@ function Home() {
                 Turn your business into an intelligent operating system.
               </h1>
               <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-muted-foreground">
-                ABsoftwaredevs AI Systems designs and deploys enterprise-grade AI automation and
+                AB7TECHDEVS AI Systems designs and deploys enterprise-grade AI automation and
                 software systems that connect your customers, workflows, data, and teams into one
                 intelligent operating environment.
               </p>
@@ -206,7 +206,7 @@ function Home() {
       {/* WHY US */}
       <Section tone="surface">
         <SectionHeading
-          eyebrow="Why ABsoftwaredevs AI Systems"
+          eyebrow="Why AB7TECHDEVS AI Systems"
           title="We don't just add AI. We engineer systems."
         />
         <div className="mt-10 grid gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
