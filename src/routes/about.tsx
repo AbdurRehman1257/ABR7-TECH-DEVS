@@ -2,9 +2,9 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Section, SectionHeading } from "@/components/site/primitives";
 import { FinalCta } from "@/components/site/FinalCta";
 
-const title = "About — Engineering Better Business Systems With AI | ABsoftwaredevs AI Systems";
+const title = "About — Engineering Better Business Systems With AI | AB7TECHDEVS AI Systems";
 const description =
-  "ABsoftwaredevs AI Systems was founded by Abdul Rehman to engineer AI automation and software systems around real business infrastructure.";
+  "AB7TECHDEVS AI Systems was founded by Abdul Rehman to engineer AI automation and software systems around real business infrastructure.";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -48,7 +48,7 @@ function AboutPage() {
         <SectionHeading
           eyebrow="About"
           title="Engineering better business systems with AI."
-          body="ABsoftwaredevs AI Systems designs, develops, and deploys intelligent business systems for companies that need infrastructure, not experiments."
+          body="AB7TECHDEVS AI Systems designs, develops, and deploys intelligent business systems for companies that need infrastructure, not experiments."
         />
       </Section>
 
@@ -64,7 +64,7 @@ function AboutPage() {
                 Founder
               </p>
               <p className="mt-4 text-[13.5px] leading-relaxed text-muted-foreground">
-                Abdul Rehman founded ABsoftwaredevs AI Systems and is responsible for the company's
+                Abdul Rehman founded AB7TECHDEVS AI Systems and is responsible for the company's
                 vision, engineering direction, and the standard applied to every system it ships.
               </p>
             </div>

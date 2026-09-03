@@ -15,7 +15,7 @@ export const Route = createFileRoute("/services/$slug")({
     if (!loaderData) {
       return { meta: [{ title: "Service not found" }, { name: "robots", content: "noindex" }] };
     }
-    const t = `${loaderData.service.name} | ABsoftwaredevs AI Systems`;
+    const t = `${loaderData.service.name} | AB7TECHDEVS AI Systems`;
     const d = loaderData.service.summary;
     return {
       meta: [
@@ -37,7 +37,7 @@ export const Route = createFileRoute("/services/$slug")({
             "@type": "Service",
             name: loaderData.service.name,
             description: d,
-            provider: { "@type": "Organization", name: "ABsoftwaredevs AI Systems" },
+            provider: { "@type": "Organization", name: "AB7TECHDEVS AI Systems" },
           }),
         },
       ],

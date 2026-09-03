@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { Section, SectionHeading } from "@/components/site/primitives";
 import { FinalCta } from "@/components/site/FinalCta";
 
-const title = "Resources — AI System Engineering Notes | ABsoftwaredevs AI Systems";
+const title = "Resources — AI System Engineering Notes | AB7TECHDEVS AI Systems";
 const description =
   "Practical reference material on scoping, integrating, and operating enterprise AI systems — architecture patterns, evaluation, and rollout guidance.";
 

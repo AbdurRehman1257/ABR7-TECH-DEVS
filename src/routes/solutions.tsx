@@ -4,7 +4,7 @@ import { solutions, serviceMap } from "@/data/services";
 import { Section, SectionHeading } from "@/components/site/primitives";
 import { FinalCta } from "@/components/site/FinalCta";
 
-const title = "Solutions by Business Function | ABsoftwaredevs AI Systems";
+const title = "Solutions by Business Function | AB7TECHDEVS AI Systems";
 const description =
   "AI systems mapped to sales, marketing, customer support, operations, revenue operations, and custom software — engineered around your existing infrastructure.";
 

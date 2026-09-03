@@ -82,14 +82,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "ABsoftwaredevs AI Systems | Enterprise AI Automation & Software Systems" },
+      { title: "AB7TECHDEVS AI Systems | Enterprise AI Automation & Software Systems" },
       {
         name: "description",
         content:
-          "ABsoftwaredevs AI Systems builds enterprise AI automation, intelligent agents, custom software, and AI-powered business systems designed around real operational workflows.",
+          "AB7TECHDEVS AI Systems builds enterprise AI automation, intelligent agents, custom software, and AI-powered business systems designed around real operational workflows.",
       },
-      { name: "author", content: "ABsoftwaredevs AI Systems" },
-      { property: "og:site_name", content: "ABsoftwaredevs AI Systems" },
+      { name: "author", content: "AB7TECHDEVS AI Systems" },
+      { property: "og:site_name", content: "AB7TECHDEVS AI Systems" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -109,7 +109,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Organization",
-          name: "ABsoftwaredevs AI Systems",
+          name: "AB7TECHDEVS AI Systems",
           description:
             "Enterprise AI automation, intelligent agents, and custom software systems.",
           founder: { "@type": "Person", name: "Abdul Rehman" },

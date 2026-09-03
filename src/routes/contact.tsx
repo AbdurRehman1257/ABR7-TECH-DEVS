@@ -3,7 +3,7 @@ import { Section, SectionHeading } from "@/components/site/primitives";
 import { ConsultationForm } from "@/components/site/ConsultationForm";
 import { Recommender } from "@/components/site/Recommender";
 
-const title = "Enterprise Consultation | ABsoftwaredevs AI Systems";
+const title = "Enterprise Consultation | AB7TECHDEVS AI Systems";
 const description =
   "Tell us where your business is losing time or opportunities. Request an enterprise consultation and we'll identify the AI system worth building.";
 

@@ -5,7 +5,7 @@ const docs: Record<string, { title: string; intro: string; sections: { h: string
   privacy: {
     title: "Privacy Policy",
     intro:
-      "This policy explains what information ABsoftwaredevs AI Systems collects through this website and how it is handled.",
+      "This policy explains what information AB7TECHDEVS AI Systems collects through this website and how it is handled.",
     sections: [
       {
         h: "Information we collect",
@@ -78,7 +78,7 @@ export const Route = createFileRoute("/legal/$slug")({
     if (!loaderData) {
       return { meta: [{ title: "Unavailable" }, { name: "robots", content: "noindex" }] };
     }
-    const t = `${loaderData.doc.title} | ABsoftwaredevs AI Systems`;
+    const t = `${loaderData.doc.title} | AB7TECHDEVS AI Systems`;
     return {
       meta: [
         { title: t },

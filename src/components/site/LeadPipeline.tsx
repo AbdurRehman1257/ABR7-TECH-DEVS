@@ -132,7 +132,7 @@ function StageOutreach() {
       </div>
       <div className="space-y-2.5 rounded-lg border border-border bg-surface p-4">
         <div className="max-w-[85%] rounded-lg rounded-tl-sm border border-border bg-background px-3 py-2 text-[13px] leading-relaxed">
-          Hi Sarah, thanks for reaching out to ABsoftwaredevs AI Systems. I can help arrange a
+          Hi Sarah, thanks for reaching out to AB7TECHDEVS AI Systems. I can help arrange a
           consultation with our team.
           <span className="mt-1 block font-mono text-[10px] text-muted-foreground">
             AI Agent · 09:41:24

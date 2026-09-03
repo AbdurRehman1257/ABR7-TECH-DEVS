@@ -19,7 +19,7 @@ export function SiteFooter() {
             <span className="flex h-7 w-7 items-center justify-center rounded-[7px] bg-navy font-mono text-[11px] font-semibold text-navy-foreground">
               AB
             </span>
-            <span className="text-[13px] font-semibold">ABsoftwaredevs AI Systems</span>
+            <span className="text-[13px] font-semibold">AB7TECHDEVS AI Systems</span>
           </div>
           <p className="mt-4 max-w-xs text-[13px] leading-relaxed text-muted-foreground">
             Intelligent systems for modern enterprises. Designed, engineered, and deployed around
@@ -87,7 +87,7 @@ export function SiteFooter() {
       <div className="border-t border-border">
         <div className="container-x flex flex-col gap-3 py-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-mono text-[11px] tracking-wide text-muted-foreground">
-            © 2026 ABsoftwaredevs AI Systems — Founded by Abdul Rehman
+            © 2026 AB7TECHDEVS AI Systems — Founded by Abdul Rehman
           </p>
           <div className="flex gap-5 text-[12px] text-muted-foreground">
             <Link to="/legal/$slug" params={{ slug: "privacy" }} className="hover:text-foreground">
