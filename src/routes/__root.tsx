@@ -82,11 +82,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "AB7TECHDEVS AI Systems | Enterprise AI Automation & Software Systems" },
+      { title: "AB7TECHDEVS AI Systems" },
       {
         name: "description",
         content:
-          "AB7TECHDEVS AI Systems builds enterprise AI automation, intelligent agents, custom software, and AI-powered business systems designed around real operational workflows.",
+          "Engineering studio for AI automation, intelligent agents, and custom business software.",
       },
       { name: "author", content: "AB7TECHDEVS AI Systems" },
       { property: "og:site_name", content: "AB7TECHDEVS AI Systems" },

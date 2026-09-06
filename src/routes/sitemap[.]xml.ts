@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
-import { services, solutions } from "@/data/services";
+import { services } from "@/data/services";
 
 const BASE_URL = "https://strat-systems.lovable.app";
 
@@ -30,14 +30,6 @@ export const Route = createFileRoute("/sitemap.xml")({
             path: `/services/${encodeURIComponent(service.slug)}`,
             changefreq: "monthly",
             priority: "0.8",
-          });
-        }
-
-        for (const solution of solutions) {
-          entries.push({
-            path: `/solutions#${encodeURIComponent(solution.slug)}`,
-            changefreq: "monthly",
-            priority: "0.5",
           });
         }
 
