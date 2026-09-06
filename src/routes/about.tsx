@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Section, SectionHeading } from "@/components/site/primitives";
 import { FinalCta } from "@/components/site/FinalCta";
+import founderPhoto from "@/assets/founder-abdul-rehman.jpg.asset.json";
 
 const title = "About — Engineering Better Business Systems With AI | AB7TECHDEVS AI Systems";
 const description =
@@ -55,18 +56,24 @@ function AboutPage() {
       <Section tone="surface">
         <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <div className="rounded-xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
-              <span className="flex h-14 w-14 items-center justify-center rounded-xl bg-navy text-[18px] font-semibold text-navy-foreground">
-                AR
-              </span>
-              <p className="mt-5 text-[17px] font-semibold">Abdul Rehman</p>
-              <p className="mt-1 font-mono text-[10.5px] tracking-[0.12em] text-muted-foreground uppercase">
-                Founder
-              </p>
-              <p className="mt-4 text-[13.5px] leading-relaxed text-muted-foreground">
-                Abdul Rehman founded AB7TECHDEVS AI Systems and is responsible for the company's
-                vision, engineering direction, and the standard applied to every system it ships.
-              </p>
+            <div className="overflow-hidden rounded-xl border border-border bg-card shadow-[var(--shadow-card)]">
+              <div className="aspect-[4/5] w-full bg-muted">
+                <img
+                  src={founderPhoto.url}
+                  alt="Abdul Rehman — Founder of AB7TECHDEVS AI Systems"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+              <div className="p-6">
+                <p className="text-[17px] font-semibold">Abdul Rehman</p>
+                <p className="mt-1 font-mono text-[10.5px] tracking-[0.12em] text-muted-foreground uppercase">
+                  Founder
+                </p>
+                <p className="mt-4 text-[13.5px] leading-relaxed text-muted-foreground">
+                  Abdul Rehman founded AB7TECHDEVS AI Systems and is responsible for the company's
+                  vision, engineering direction, and the standard applied to every system it ships.
+                </p>
+              </div>
             </div>
           </div>
           <div>
@@ -89,6 +96,28 @@ function AboutPage() {
               We deliberately publish no client names, awards, revenue figures, or years-of-experience
               claims that have not been supplied and verified.
             </p>
+          </div>
+        </div>
+      </Section>
+
+      <Section>
+        <div className="mx-auto max-w-4xl text-center">
+          <p className="eyebrow">Founder&apos;s message</p>
+          <blockquote className="mt-6 text-2xl font-medium leading-snug tracking-tight sm:text-[2rem] sm:leading-[1.25]">
+            &ldquo;My goal is not to sell you another AI tool. It is to build a system that removes
+            the repetitive work slowing your team down, while keeping your people in control of the
+            decisions that matter.&rdquo;
+          </blockquote>
+          <div className="mt-8 inline-flex items-center gap-3 rounded-full border border-border bg-surface-2 px-4 py-2">
+            <img
+              src={founderPhoto.url}
+              alt="Abdul Rehman"
+              className="h-9 w-9 rounded-full object-cover"
+            />
+            <div className="text-left">
+              <p className="text-sm font-semibold">Abdul Rehman</p>
+              <p className="text-xs text-muted-foreground">Founder, AB7TECHDEVS AI Systems</p>
+            </div>
           </div>
         </div>
       </Section>
